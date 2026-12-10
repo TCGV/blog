@@ -27,33 +27,33 @@
 
 <body>
 
-<div class="container-fluid">
-    <div class="row-fluid">
-        <div class="navbar navbar navbar-fixed-top" role="navigation">
+<header class="site-header">
+    <div class="container">
+        <nav class="site-navigation" aria-label="Main navigation">
             <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                  <span class="sr-only">Toggle navigation</span>
-                  <span class="icon-bar"></span>
-                  <span class="icon-bar"></span>
-                  <span class="icon-bar"></span>
-                </button>
                 <a class="navbar-brand" href="{{ site.baseurl }}/">{{ site.name }}</a>
-              </div>
-              <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-controls="bs-example-navbar-collapse-1" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
                 <ul class="nav navbar-nav">
-                    <li class="active"><a href="{{ site.baseurl }}/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a></li>
-                    <li class="active visible-xs-block"><a href="{{ site.baseurl }}/links.html">Tags</a></li>
-                    <li class="active"><a href="{{ site.baseurl }}/archive.html">Archive</a></li>
-                    <li class="active"><a href="{{ site.baseurl }}/about.html">About</a></li>
-                    <li class="active"><a href="{{ site.baseurl }}/feed.xml">RSS</a></li>
+                    <li><a href="{{ site.baseurl }}/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a></li>
+                    <li class="visible-xs-block"><a href="{{ site.baseurl }}/links.html"{% if page.url == '/links.html' %} aria-current="page"{% endif %}>Tags</a></li>
+                    <li><a href="{{ site.baseurl }}/archive.html"{% if page.url == '/archive.html' %} aria-current="page"{% endif %}>Archive</a></li>
+                    <li><a href="{{ site.baseurl }}/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a></li>
+                    <li><a href="{{ site.baseurl }}/feed.xml">RSS</a></li>
                     {% if site.gitlab != '' %}
-                      <li class="active"><a href="https://gitlab.com/{{ site.gitlab }}">Gitlab</a></li>
+                      <li><a href="https://gitlab.com/{{ site.gitlab }}">Gitlab</a></li>
                     {% endif %}
                     {% if site.github != '' %}
-                      <li class="active"><a href="https://github.com/{{ site.github }}">Github</a></li>
+                      <li><a href="https://github.com/{{ site.github }}">Github</a></li>
                     {% endif %}
                 </ul>
-              </div>
-        </div>
+            </div>
+        </nav>
     </div>
-</div>
+</header>
