@@ -1,7 +1,7 @@
 # Jekyll configuration
 
 name: thomas vilhena
-description: Thoughts on Software Development
+description: Thoughts on technology, engineering and business.
 
 # url is currently only used only for the RSS feed in feed.xml
 url: https://thomasvilhena.com
