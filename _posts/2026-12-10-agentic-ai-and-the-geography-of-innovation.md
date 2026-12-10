@@ -17,8 +17,10 @@ Building a startup in São Paulo, Brazil, as I have, means operating under diffe
 
 Throughout 2026, I've seen individual engineers build sophisticated applications that, just a couple of years ago, would have required entire multidisciplinary teams and months of development.
 
-What's being democratized isn't necessarily expertise, but access to the resources that amplify it.
+What’s being democratized isn’t necessarily expertise, but **access to the resources that amplify its impact**.
 
-The interesting implication isn't just productivity. It's *Economic Enablement*: products that were technically possible but economically impractical for resource-constrained companies are now within reach.
+The interesting implication isn't just productivity. It's **Economic Enablement**: products that were technically possible but economically impractical for resource-constrained companies are now within reach.
 
 My bet is that we'll see more ambitious software products emerge from places that have historically lacked the resources to build them.
+
+This doesn't necessarily mean that established innovation hubs will lose their advantage. But it does mean that geography may become less of a constraint on what an ambitious engineer or company can realistically build.
