@@ -1,3 +1,12 @@
+@font-face {
+    font-family: "Newsreader";
+    src: url("../fonts/newsreader-signature-italic-500.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 500;
+    font-display: swap;
+    unicode-range: U+20, U+61, U+65, U+68-69, U+6C-6F, U+73-74, U+76;
+}
+
 :root {
     --color-page: #f4f2ed;
     --color-surface: #fdfcfa;
@@ -66,9 +75,14 @@ a:is(:hover, :focus, :active) {
     height: auto;
     padding: 0;
     color: var(--color-text);
-    font-size: 20px;
-    font-weight: 600;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 26px;
+    font-style: italic;
+    font-weight: 500;
+    font-optical-sizing: auto;
+    letter-spacing: -.025em;
     line-height: 24px;
+    white-space: nowrap;
 }
 
 .site-navigation .navbar-toggle {
@@ -101,6 +115,10 @@ a:is(:hover, :focus, :active) {
 }
 
 @media (max-width: 767px) {
+    .site-navigation .navbar-brand {
+        font-size: 24px;
+    }
+
     .site-navigation .navbar-collapse.in {
         max-height: calc(100vh - 57px);
         overflow-y: auto;
@@ -245,6 +263,7 @@ a:focus-visible,
 }
 
 .post-header,
+.about-content,
 .article :is(.content, .post-content) {
     max-width: 75ch;
     margin-inline: auto;
@@ -299,6 +318,7 @@ a:focus-visible,
     }
 }
 
+.about-content > p,
 .article :is(.content, .post-content) > :is(p, ul, ol) {
     margin-bottom: 16px;
 }
@@ -323,6 +343,7 @@ a:focus-visible,
     font-size: 18px;
 }
 
+.about-content a,
 .article :is(.content, .post-content) a {
     text-decoration: underline;
     text-underline-offset: .15em;

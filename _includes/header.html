@@ -12,10 +12,10 @@
     <title>{{ site.name }}'s blog</title>
     {% endif %}
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="apple-touch-icon" sizes="180x180" href="/resources/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/resources/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/resources/favicon/favicon-16x16.png">
-    <link rel="manifest" href="/resources/favicon/site.webmanifest">
+    <link rel="icon" href="{{ '/resources/favicon/favicon.ico' | relative_url }}" sizes="any">
+    <link rel="icon" href="{{ '/resources/favicon/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/resources/favicon/apple-touch-icon.png' | relative_url }}" sizes="180x180">
+    <link rel="manifest" href="{{ '/resources/favicon/site.webmanifest' | relative_url }}">
     <script src="{{ site.baseurl }}/js/jquery.min.js"></script>
     <script src="{{ site.baseurl }}/js/bootstrap.min.js"></script>
     <script src="{{ site.baseurl }}/js/theme.js"></script>
@@ -44,7 +44,7 @@
                     <li><a href="{{ site.baseurl }}/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a></li>
                     <li class="visible-xs-block"><a href="{{ site.baseurl }}/links.html"{% if page.url == '/links.html' %} aria-current="page"{% endif %}>Tags</a></li>
                     <li><a href="{{ site.baseurl }}/archive.html"{% if page.url == '/archive.html' %} aria-current="page"{% endif %}>Archive</a></li>
-                    <li><a href="{{ site.baseurl }}/about.html"{% if page.url == '/about.html' %} aria-current="page"{% endif %}>About</a></li>
+                    <li><a href="{{ site.baseurl }}/about.html"{% if page.path == 'about.html' %} aria-current="page"{% endif %}>About</a></li>
                     <li><a href="{{ site.baseurl }}/feed.xml">RSS</a></li>
                     {% if site.gitlab != '' %}
                       <li><a href="https://gitlab.com/{{ site.gitlab }}">Gitlab</a></li>
