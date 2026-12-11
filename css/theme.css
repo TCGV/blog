@@ -115,6 +115,15 @@ a:is(:hover, :focus, :active) {
 }
 
 @media (max-width: 767px) {
+    .site-header {
+        border-bottom: 1px solid var(--color-border);
+        box-shadow: 0 2px 4px rgba(40, 45, 48, .08);
+    }
+
+    .site-navigation {
+        border-bottom: 0;
+    }
+
     .site-navigation .navbar-brand {
         font-size: 24px;
     }
